@@ -1,0 +1,89 @@
+# GROUP-246
+
+- DHash: `ce54829c8d829255`
+- Image size: `1080x2392`
+- Representative checklist: `31_link_purpose_in_context`
+- Representative screen tag: `2026-03-12_070654`
+- Representative screen title: `Maps`
+- Contributing checklists: `31_link_purpose_in_context`, `33_multiple_ways`, `36_pointer_cancellation`, `37_pointer_gestures`
+- Total contributing screens: 4
+- Total contributing issues: 68
+- Issue summary: image_missing_description x4, missing_accessible_name x24, small_touch_target x40
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-246/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-246/annotated.png`
+- Raw XML: unavailable
+- Enhanced XML: unavailable
+
+## Issue Snippets
+
+- `31_link_purpose_in_context` / `ISSUE-001` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-002` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-003` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-004` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-005` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-006` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-007` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-008` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-009` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-010` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-011` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-012` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-013` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-014` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-015` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-016` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-017` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-001` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-002` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-003` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-004` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-005` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-006` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-007` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-008` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-009` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-010` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-011` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-012` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-013` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-014` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-015` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-016` -> XML unavailable
+- `33_multiple_ways` / `ISSUE-017` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-001` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-002` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-003` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-004` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-005` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-006` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-007` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-008` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-009` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-010` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-011` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-012` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-013` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-014` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-015` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-016` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-017` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-001` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-002` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-003` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-004` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-005` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-006` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-007` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-008` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-009` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-010` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-011` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-012` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-013` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-014` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-015` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-016` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-017` -> XML unavailable

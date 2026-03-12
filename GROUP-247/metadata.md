@@ -1,0 +1,157 @@
+# GROUP-247
+
+- DHash: `ce54a28c8d829255`
+- Image size: `1080x2392`
+- Representative checklist: `38_target_size_minimum`
+- Representative screen tag: `2026-03-12_091859`
+- Representative screen title: `Maps`
+- Contributing checklists: `38_target_size_minimum`, `39_content_on_hover_or_focus`, `40_contrast_minimum`, `41_images_of_text`, `42_non_text_contrast`, `43_reflow`, `44_resize_text`, `45_text_spacing`
+- Total contributing screens: 8
+- Total contributing issues: 136
+- Issue summary: image_missing_description x8, missing_accessible_name x48, small_touch_target x80
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-247/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-247/annotated.png`
+- Raw XML: unavailable
+- Enhanced XML: unavailable
+
+## Issue Snippets
+
+- `38_target_size_minimum` / `ISSUE-001` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-002` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-003` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-004` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-005` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-006` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-007` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-008` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-009` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-010` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-011` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-012` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-013` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-014` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-015` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-016` -> XML unavailable
+- `38_target_size_minimum` / `ISSUE-017` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-001` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-002` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-003` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-004` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-005` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-006` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-007` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-008` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-009` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-010` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-011` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-012` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-013` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-014` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-015` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-016` -> XML unavailable
+- `39_content_on_hover_or_focus` / `ISSUE-017` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-001` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-002` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-003` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-004` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-005` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-006` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-007` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-008` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-009` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-010` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-011` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-012` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-013` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-014` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-015` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-016` -> XML unavailable
+- `40_contrast_minimum` / `ISSUE-017` -> XML unavailable
+- `41_images_of_text` / `ISSUE-001` -> XML unavailable
+- `41_images_of_text` / `ISSUE-002` -> XML unavailable
+- `41_images_of_text` / `ISSUE-003` -> XML unavailable
+- `41_images_of_text` / `ISSUE-004` -> XML unavailable
+- `41_images_of_text` / `ISSUE-005` -> XML unavailable
+- `41_images_of_text` / `ISSUE-006` -> XML unavailable
+- `41_images_of_text` / `ISSUE-007` -> XML unavailable
+- `41_images_of_text` / `ISSUE-008` -> XML unavailable
+- `41_images_of_text` / `ISSUE-009` -> XML unavailable
+- `41_images_of_text` / `ISSUE-010` -> XML unavailable
+- `41_images_of_text` / `ISSUE-011` -> XML unavailable
+- `41_images_of_text` / `ISSUE-012` -> XML unavailable
+- `41_images_of_text` / `ISSUE-013` -> XML unavailable
+- `41_images_of_text` / `ISSUE-014` -> XML unavailable
+- `41_images_of_text` / `ISSUE-015` -> XML unavailable
+- `41_images_of_text` / `ISSUE-016` -> XML unavailable
+- `41_images_of_text` / `ISSUE-017` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-001` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-002` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-003` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-004` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-005` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-006` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-007` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-008` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-009` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-010` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-011` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-012` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-013` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-014` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-015` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-016` -> XML unavailable
+- `42_non_text_contrast` / `ISSUE-017` -> XML unavailable
+- `43_reflow` / `ISSUE-001` -> XML unavailable
+- `43_reflow` / `ISSUE-002` -> XML unavailable
+- `43_reflow` / `ISSUE-003` -> XML unavailable
+- `43_reflow` / `ISSUE-004` -> XML unavailable
+- `43_reflow` / `ISSUE-005` -> XML unavailable
+- `43_reflow` / `ISSUE-006` -> XML unavailable
+- `43_reflow` / `ISSUE-007` -> XML unavailable
+- `43_reflow` / `ISSUE-008` -> XML unavailable
+- `43_reflow` / `ISSUE-009` -> XML unavailable
+- `43_reflow` / `ISSUE-010` -> XML unavailable
+- `43_reflow` / `ISSUE-011` -> XML unavailable
+- `43_reflow` / `ISSUE-012` -> XML unavailable
+- `43_reflow` / `ISSUE-013` -> XML unavailable
+- `43_reflow` / `ISSUE-014` -> XML unavailable
+- `43_reflow` / `ISSUE-015` -> XML unavailable
+- `43_reflow` / `ISSUE-016` -> XML unavailable
+- `43_reflow` / `ISSUE-017` -> XML unavailable
+- `44_resize_text` / `ISSUE-001` -> XML unavailable
+- `44_resize_text` / `ISSUE-002` -> XML unavailable
+- `44_resize_text` / `ISSUE-003` -> XML unavailable
+- `44_resize_text` / `ISSUE-004` -> XML unavailable
+- `44_resize_text` / `ISSUE-005` -> XML unavailable
+- `44_resize_text` / `ISSUE-006` -> XML unavailable
+- `44_resize_text` / `ISSUE-007` -> XML unavailable
+- `44_resize_text` / `ISSUE-008` -> XML unavailable
+- `44_resize_text` / `ISSUE-009` -> XML unavailable
+- `44_resize_text` / `ISSUE-010` -> XML unavailable
+- `44_resize_text` / `ISSUE-011` -> XML unavailable
+- `44_resize_text` / `ISSUE-012` -> XML unavailable
+- `44_resize_text` / `ISSUE-013` -> XML unavailable
+- `44_resize_text` / `ISSUE-014` -> XML unavailable
+- `44_resize_text` / `ISSUE-015` -> XML unavailable
+- `44_resize_text` / `ISSUE-016` -> XML unavailable
+- `44_resize_text` / `ISSUE-017` -> XML unavailable
+- `45_text_spacing` / `ISSUE-001` -> XML unavailable
+- `45_text_spacing` / `ISSUE-002` -> XML unavailable
+- `45_text_spacing` / `ISSUE-003` -> XML unavailable
+- `45_text_spacing` / `ISSUE-004` -> XML unavailable
+- `45_text_spacing` / `ISSUE-005` -> XML unavailable
+- `45_text_spacing` / `ISSUE-006` -> XML unavailable
+- `45_text_spacing` / `ISSUE-007` -> XML unavailable
+- `45_text_spacing` / `ISSUE-008` -> XML unavailable
+- `45_text_spacing` / `ISSUE-009` -> XML unavailable
+- `45_text_spacing` / `ISSUE-010` -> XML unavailable
+- `45_text_spacing` / `ISSUE-011` -> XML unavailable
+- `45_text_spacing` / `ISSUE-012` -> XML unavailable
+- `45_text_spacing` / `ISSUE-013` -> XML unavailable
+- `45_text_spacing` / `ISSUE-014` -> XML unavailable
+- `45_text_spacing` / `ISSUE-015` -> XML unavailable
+- `45_text_spacing` / `ISSUE-016` -> XML unavailable
+- `45_text_spacing` / `ISSUE-017` -> XML unavailable

@@ -1,0 +1,126 @@
+# GROUP-243
+
+- DHash: `cc54c383989a8069`
+- Image size: `1080x2392`
+- Representative checklist: `34_no_keyboard_trap`
+- Representative screen tag: `2026-03-12_080940`
+- Representative screen title: `SKAI`
+- Contributing checklists: `34_no_keyboard_trap`
+- Total contributing screens: 2
+- Total contributing issues: 105
+- Issue summary: input_missing_label x2, missing_accessible_name x44, naf_element x39, not_focusable x2, small_touch_target x18
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-243/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-243/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-243/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-243/enhanced.xml`
+
+## Issue Snippets
+
+- `34_no_keyboard_trap` / `ISSUE-051` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-051.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-052` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-052.xml` (containing)
+- `34_no_keyboard_trap` / `ISSUE-053` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-053.xml` (containing)
+- `34_no_keyboard_trap` / `ISSUE-054` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-054.xml` (containing)
+- `34_no_keyboard_trap` / `ISSUE-055` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-055.xml` (containing)
+- `34_no_keyboard_trap` / `ISSUE-056` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-056.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-057` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-057.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-058` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-058.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-059` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-059.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-060` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-060.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-061` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-061.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-062` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-062.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-063` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-063.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-064` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-064.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-065` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-065.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-066` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-066.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-067` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-067.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-068` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-068.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-069` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-069.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-070` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-070.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-071` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-071.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-072` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-072.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-073` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-073.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-074` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-074.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-075` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-075.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-076` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-076.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-077` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-077.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-078` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-078.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-079` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-079.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-080` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-080.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-081` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-081.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-082` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-082.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-083` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-083.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-084` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-084.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-085` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-085.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-086` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-086.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-087` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-087.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-088` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-088.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-089` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-089.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-090` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-090.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-091` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-091.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-092` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-092.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-093` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-093.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-094` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-094.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-095` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-095.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-096` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-096.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-097` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-097.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-098` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-098.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-099` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-099.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-100` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-100.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-101` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-101.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-102` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-102.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-103` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-103.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-104` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-104.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-105` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-105.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-106` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-106.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-107` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-107.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-108` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-108.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-109` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-109.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-110` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-110.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-111` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-111.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-112` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-112.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-113` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-113.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-114` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-114.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-115` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-115.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-116` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-116.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-117` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-117.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-118` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-118.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-119` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-119.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-120` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-120.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-121` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-121.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-122` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-122.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-123` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-123.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-124` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-124.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-125` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-125.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-126` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-126.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-127` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-127.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-128` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-128.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-129` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-129.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-130` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-130.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-131` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-131.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-132` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-132.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-133` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-133.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-134` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-134.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-135` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-135.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-136` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-136.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-137` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-137.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-138` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-138.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-139` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-139.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-140` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-140.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-141` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-141.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-142` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-142.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-143` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-143.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-144` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-144.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-145` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-145.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-146` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-146.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-147` -> `checklist_reports/_review/evidence/GROUP-243/34_no_keyboard_trap__ISSUE-147.xml` (exact)
+- `34_no_keyboard_trap` / `ISSUE-043` -> XML unavailable
+- `34_no_keyboard_trap` / `ISSUE-044` -> XML unavailable
+- `34_no_keyboard_trap` / `ISSUE-045` -> XML unavailable
+- `34_no_keyboard_trap` / `ISSUE-046` -> XML unavailable
+- `34_no_keyboard_trap` / `ISSUE-047` -> XML unavailable
+- `34_no_keyboard_trap` / `ISSUE-048` -> XML unavailable
+- `34_no_keyboard_trap` / `ISSUE-049` -> XML unavailable
+- `34_no_keyboard_trap` / `ISSUE-050` -> XML unavailable

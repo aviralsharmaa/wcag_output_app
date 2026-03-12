@@ -1,0 +1,112 @@
+# GROUP-252
+
+- DHash: `ce941383809a8829`
+- Image size: `1080x2392`
+- Representative checklist: `19_language_of_page`
+- Representative screen tag: `2026-03-12_035045`
+- Representative screen title: `)`
+- Contributing checklists: `19_language_of_page`
+- Total contributing screens: 1
+- Total contributing issues: 91
+- Issue summary: input_missing_label x1, missing_accessible_name x52, naf_element x25, not_focusable x1, small_touch_target x12
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-252/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-252/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-252/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-252/enhanced.xml`
+
+## Issue Snippets
+
+- `19_language_of_page` / `ISSUE-112` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-112.xml` (exact)
+- `19_language_of_page` / `ISSUE-113` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-113.xml` (exact)
+- `19_language_of_page` / `ISSUE-114` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-114.xml` (exact)
+- `19_language_of_page` / `ISSUE-115` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-115.xml` (exact)
+- `19_language_of_page` / `ISSUE-116` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-116.xml` (exact)
+- `19_language_of_page` / `ISSUE-117` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-117.xml` (exact)
+- `19_language_of_page` / `ISSUE-118` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-118.xml` (exact)
+- `19_language_of_page` / `ISSUE-119` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-119.xml` (exact)
+- `19_language_of_page` / `ISSUE-120` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-120.xml` (exact)
+- `19_language_of_page` / `ISSUE-121` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-121.xml` (exact)
+- `19_language_of_page` / `ISSUE-122` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-122.xml` (exact)
+- `19_language_of_page` / `ISSUE-123` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-123.xml` (exact)
+- `19_language_of_page` / `ISSUE-124` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-124.xml` (exact)
+- `19_language_of_page` / `ISSUE-125` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-125.xml` (exact)
+- `19_language_of_page` / `ISSUE-126` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-126.xml` (exact)
+- `19_language_of_page` / `ISSUE-127` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-127.xml` (exact)
+- `19_language_of_page` / `ISSUE-128` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-128.xml` (exact)
+- `19_language_of_page` / `ISSUE-129` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-129.xml` (exact)
+- `19_language_of_page` / `ISSUE-130` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-130.xml` (exact)
+- `19_language_of_page` / `ISSUE-131` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-131.xml` (exact)
+- `19_language_of_page` / `ISSUE-132` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-132.xml` (exact)
+- `19_language_of_page` / `ISSUE-133` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-133.xml` (exact)
+- `19_language_of_page` / `ISSUE-134` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-134.xml` (exact)
+- `19_language_of_page` / `ISSUE-135` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-135.xml` (containing)
+- `19_language_of_page` / `ISSUE-136` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-136.xml` (containing)
+- `19_language_of_page` / `ISSUE-137` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-137.xml` (containing)
+- `19_language_of_page` / `ISSUE-138` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-138.xml` (containing)
+- `19_language_of_page` / `ISSUE-139` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-139.xml` (containing)
+- `19_language_of_page` / `ISSUE-140` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-140.xml` (containing)
+- `19_language_of_page` / `ISSUE-141` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-141.xml` (containing)
+- `19_language_of_page` / `ISSUE-142` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-142.xml` (containing)
+- `19_language_of_page` / `ISSUE-143` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-143.xml` (exact)
+- `19_language_of_page` / `ISSUE-144` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-144.xml` (exact)
+- `19_language_of_page` / `ISSUE-145` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-145.xml` (exact)
+- `19_language_of_page` / `ISSUE-146` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-146.xml` (exact)
+- `19_language_of_page` / `ISSUE-147` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-147.xml` (exact)
+- `19_language_of_page` / `ISSUE-148` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-148.xml` (exact)
+- `19_language_of_page` / `ISSUE-149` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-149.xml` (exact)
+- `19_language_of_page` / `ISSUE-150` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-150.xml` (exact)
+- `19_language_of_page` / `ISSUE-151` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-151.xml` (exact)
+- `19_language_of_page` / `ISSUE-152` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-152.xml` (exact)
+- `19_language_of_page` / `ISSUE-153` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-153.xml` (exact)
+- `19_language_of_page` / `ISSUE-154` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-154.xml` (exact)
+- `19_language_of_page` / `ISSUE-155` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-155.xml` (exact)
+- `19_language_of_page` / `ISSUE-156` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-156.xml` (exact)
+- `19_language_of_page` / `ISSUE-157` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-157.xml` (exact)
+- `19_language_of_page` / `ISSUE-158` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-158.xml` (exact)
+- `19_language_of_page` / `ISSUE-159` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-159.xml` (exact)
+- `19_language_of_page` / `ISSUE-160` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-160.xml` (exact)
+- `19_language_of_page` / `ISSUE-161` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-161.xml` (exact)
+- `19_language_of_page` / `ISSUE-162` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-162.xml` (exact)
+- `19_language_of_page` / `ISSUE-163` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-163.xml` (exact)
+- `19_language_of_page` / `ISSUE-164` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-164.xml` (exact)
+- `19_language_of_page` / `ISSUE-165` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-165.xml` (exact)
+- `19_language_of_page` / `ISSUE-166` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-166.xml` (exact)
+- `19_language_of_page` / `ISSUE-167` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-167.xml` (exact)
+- `19_language_of_page` / `ISSUE-168` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-168.xml` (exact)
+- `19_language_of_page` / `ISSUE-169` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-169.xml` (exact)
+- `19_language_of_page` / `ISSUE-170` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-170.xml` (exact)
+- `19_language_of_page` / `ISSUE-171` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-171.xml` (exact)
+- `19_language_of_page` / `ISSUE-172` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-172.xml` (exact)
+- `19_language_of_page` / `ISSUE-173` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-173.xml` (exact)
+- `19_language_of_page` / `ISSUE-174` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-174.xml` (exact)
+- `19_language_of_page` / `ISSUE-175` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-175.xml` (exact)
+- `19_language_of_page` / `ISSUE-176` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-176.xml` (exact)
+- `19_language_of_page` / `ISSUE-177` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-177.xml` (exact)
+- `19_language_of_page` / `ISSUE-178` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-178.xml` (exact)
+- `19_language_of_page` / `ISSUE-179` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-179.xml` (exact)
+- `19_language_of_page` / `ISSUE-180` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-180.xml` (exact)
+- `19_language_of_page` / `ISSUE-181` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-181.xml` (exact)
+- `19_language_of_page` / `ISSUE-182` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-182.xml` (exact)
+- `19_language_of_page` / `ISSUE-183` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-183.xml` (exact)
+- `19_language_of_page` / `ISSUE-184` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-184.xml` (exact)
+- `19_language_of_page` / `ISSUE-185` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-185.xml` (exact)
+- `19_language_of_page` / `ISSUE-186` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-186.xml` (exact)
+- `19_language_of_page` / `ISSUE-187` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-187.xml` (exact)
+- `19_language_of_page` / `ISSUE-188` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-188.xml` (exact)
+- `19_language_of_page` / `ISSUE-189` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-189.xml` (exact)
+- `19_language_of_page` / `ISSUE-190` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-190.xml` (exact)
+- `19_language_of_page` / `ISSUE-191` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-191.xml` (exact)
+- `19_language_of_page` / `ISSUE-192` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-192.xml` (exact)
+- `19_language_of_page` / `ISSUE-193` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-193.xml` (exact)
+- `19_language_of_page` / `ISSUE-194` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-194.xml` (exact)
+- `19_language_of_page` / `ISSUE-195` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-195.xml` (exact)
+- `19_language_of_page` / `ISSUE-196` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-196.xml` (exact)
+- `19_language_of_page` / `ISSUE-197` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-197.xml` (exact)
+- `19_language_of_page` / `ISSUE-198` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-198.xml` (exact)
+- `19_language_of_page` / `ISSUE-199` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-199.xml` (exact)
+- `19_language_of_page` / `ISSUE-200` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-200.xml` (exact)
+- `19_language_of_page` / `ISSUE-201` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-201.xml` (exact)
+- `19_language_of_page` / `ISSUE-202` -> `checklist_reports/_review/evidence/GROUP-252/19_language_of_page__ISSUE-202.xml` (exact)

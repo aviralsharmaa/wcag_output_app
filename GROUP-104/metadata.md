@@ -1,0 +1,81 @@
+# GROUP-104
+
+- DHash: `880b62f000280069`
+- Image size: `1080x2392`
+- Representative checklist: `18_info_and_relationships`
+- Representative screen tag: `2026-03-12_034359`
+- Representative screen title: `Main`
+- Contributing checklists: `18_info_and_relationships`, `27_character_key_shortcuts`, `21_on_focus`
+- Total contributing screens: 3
+- Total contributing issues: 60
+- Issue summary: small_touch_target x60
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-104/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-104/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-104/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-104/enhanced.xml`
+
+## Issue Snippets
+
+- `18_info_and_relationships` / `ISSUE-211` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-211.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-212` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-212.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-213` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-213.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-214` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-214.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-215` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-215.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-216` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-216.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-217` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-217.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-218` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-218.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-219` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-219.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-220` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-220.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-221` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-221.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-222` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-222.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-223` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-223.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-224` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-224.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-225` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-225.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-226` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-226.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-227` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-227.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-228` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-228.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-229` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-229.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-230` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-230.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-231` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-231.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-232` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-232.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-233` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-233.xml` (exact)
+- `18_info_and_relationships` / `ISSUE-234` -> `checklist_reports/_review/evidence/GROUP-104/18_info_and_relationships__ISSUE-234.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-017` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-017.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-018` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-018.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-019` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-019.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-020` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-020.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-021` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-021.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-022` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-022.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-023` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-023.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-024` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-024.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-025` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-025.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-026` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-026.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-027` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-027.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-028` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-028.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-029` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-029.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-030` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-030.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-031` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-031.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-032` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-032.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-033` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-033.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-034` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-034.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-035` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-035.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-036` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-036.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-037` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-037.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-038` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-038.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-039` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-039.xml` (exact)
+- `27_character_key_shortcuts` / `ISSUE-040` -> `checklist_reports/_review/evidence/GROUP-104/27_character_key_shortcuts__ISSUE-040.xml` (exact)
+- `21_on_focus` / `ISSUE-019` -> XML unavailable
+- `21_on_focus` / `ISSUE-020` -> XML unavailable
+- `21_on_focus` / `ISSUE-021` -> XML unavailable
+- `21_on_focus` / `ISSUE-022` -> XML unavailable
+- `21_on_focus` / `ISSUE-023` -> XML unavailable
+- `21_on_focus` / `ISSUE-024` -> XML unavailable
+- `21_on_focus` / `ISSUE-025` -> XML unavailable
+- `21_on_focus` / `ISSUE-026` -> XML unavailable
+- `21_on_focus` / `ISSUE-027` -> XML unavailable
+- `21_on_focus` / `ISSUE-028` -> XML unavailable
+- `21_on_focus` / `ISSUE-029` -> XML unavailable
+- `21_on_focus` / `ISSUE-030` -> XML unavailable

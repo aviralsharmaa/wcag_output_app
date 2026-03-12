@@ -1,0 +1,214 @@
+# GROUP-229
+
+- DHash: `ca94928e22235045`
+- Image size: `1080x2392`
+- Representative checklist: `23_orientation`
+- Representative screen tag: `2026-03-12_045818`
+- Representative screen title: `Main`
+- Contributing checklists: `23_orientation`, `25_sensory_characteristics`, `03_identify_input_purpose`, `05_status_messages`, `08_meaningful_sequence`, `09_error_identification`, `21_on_focus`, `22_on_input`, `24_parsing_obsolete_and_removed`, `27_character_key_shortcuts`, `29_focus_not_obscured_minimum`
+- Total contributing screens: 12
+- Total contributing issues: 193
+- Issue summary: image_missing_description x11, missing_accessible_name x60, naf_element x2, small_touch_target x120
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-229/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-229/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-229/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-229/enhanced.xml`
+
+## Issue Snippets
+
+- `23_orientation` / `ISSUE-081` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-081.xml` (exact)
+- `23_orientation` / `ISSUE-082` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-082.xml` (exact)
+- `23_orientation` / `ISSUE-083` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-083.xml` (exact)
+- `23_orientation` / `ISSUE-084` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-084.xml` (exact)
+- `23_orientation` / `ISSUE-085` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-085.xml` (exact)
+- `23_orientation` / `ISSUE-086` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-086.xml` (exact)
+- `23_orientation` / `ISSUE-087` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-087.xml` (exact)
+- `23_orientation` / `ISSUE-088` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-088.xml` (exact)
+- `23_orientation` / `ISSUE-089` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-089.xml` (exact)
+- `23_orientation` / `ISSUE-090` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-090.xml` (exact)
+- `23_orientation` / `ISSUE-091` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-091.xml` (exact)
+- `23_orientation` / `ISSUE-092` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-092.xml` (exact)
+- `23_orientation` / `ISSUE-093` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-093.xml` (exact)
+- `23_orientation` / `ISSUE-094` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-094.xml` (exact)
+- `23_orientation` / `ISSUE-095` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-095.xml` (exact)
+- `23_orientation` / `ISSUE-096` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-096.xml` (exact)
+- `23_orientation` / `ISSUE-097` -> `checklist_reports/_review/evidence/GROUP-229/23_orientation__ISSUE-097.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-023` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-023.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-024` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-024.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-025` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-025.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-026` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-026.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-027` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-027.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-028` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-028.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-029` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-029.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-030` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-030.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-031` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-031.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-032` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-032.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-033` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-033.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-034` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-034.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-035` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-035.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-036` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-036.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-037` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-037.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-038` -> `checklist_reports/_review/evidence/GROUP-229/25_sensory_characteristics__ISSUE-038.xml` (containing)
+- `03_identify_input_purpose` / `ISSUE-001` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-002` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-003` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-004` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-005` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-006` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-007` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-008` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-009` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-010` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-011` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-012` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-013` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-014` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-015` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-016` -> XML unavailable
+- `05_status_messages` / `ISSUE-001` -> XML unavailable
+- `05_status_messages` / `ISSUE-002` -> XML unavailable
+- `05_status_messages` / `ISSUE-003` -> XML unavailable
+- `05_status_messages` / `ISSUE-004` -> XML unavailable
+- `05_status_messages` / `ISSUE-005` -> XML unavailable
+- `05_status_messages` / `ISSUE-006` -> XML unavailable
+- `05_status_messages` / `ISSUE-007` -> XML unavailable
+- `05_status_messages` / `ISSUE-008` -> XML unavailable
+- `05_status_messages` / `ISSUE-009` -> XML unavailable
+- `05_status_messages` / `ISSUE-010` -> XML unavailable
+- `05_status_messages` / `ISSUE-011` -> XML unavailable
+- `05_status_messages` / `ISSUE-012` -> XML unavailable
+- `05_status_messages` / `ISSUE-013` -> XML unavailable
+- `05_status_messages` / `ISSUE-014` -> XML unavailable
+- `05_status_messages` / `ISSUE-015` -> XML unavailable
+- `05_status_messages` / `ISSUE-016` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-001` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-002` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-003` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-004` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-005` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-006` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-007` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-008` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-009` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-010` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-011` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-012` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-013` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-014` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-015` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-016` -> XML unavailable
+- `09_error_identification` / `ISSUE-001` -> XML unavailable
+- `09_error_identification` / `ISSUE-002` -> XML unavailable
+- `09_error_identification` / `ISSUE-003` -> XML unavailable
+- `09_error_identification` / `ISSUE-004` -> XML unavailable
+- `09_error_identification` / `ISSUE-005` -> XML unavailable
+- `09_error_identification` / `ISSUE-006` -> XML unavailable
+- `09_error_identification` / `ISSUE-007` -> XML unavailable
+- `09_error_identification` / `ISSUE-008` -> XML unavailable
+- `09_error_identification` / `ISSUE-009` -> XML unavailable
+- `09_error_identification` / `ISSUE-010` -> XML unavailable
+- `09_error_identification` / `ISSUE-011` -> XML unavailable
+- `09_error_identification` / `ISSUE-012` -> XML unavailable
+- `09_error_identification` / `ISSUE-013` -> XML unavailable
+- `09_error_identification` / `ISSUE-014` -> XML unavailable
+- `09_error_identification` / `ISSUE-015` -> XML unavailable
+- `09_error_identification` / `ISSUE-016` -> XML unavailable
+- `21_on_focus` / `ISSUE-001` -> XML unavailable
+- `21_on_focus` / `ISSUE-002` -> XML unavailable
+- `21_on_focus` / `ISSUE-003` -> XML unavailable
+- `21_on_focus` / `ISSUE-004` -> XML unavailable
+- `21_on_focus` / `ISSUE-005` -> XML unavailable
+- `21_on_focus` / `ISSUE-006` -> XML unavailable
+- `21_on_focus` / `ISSUE-007` -> XML unavailable
+- `21_on_focus` / `ISSUE-008` -> XML unavailable
+- `21_on_focus` / `ISSUE-009` -> XML unavailable
+- `21_on_focus` / `ISSUE-010` -> XML unavailable
+- `21_on_focus` / `ISSUE-011` -> XML unavailable
+- `21_on_focus` / `ISSUE-012` -> XML unavailable
+- `21_on_focus` / `ISSUE-013` -> XML unavailable
+- `21_on_focus` / `ISSUE-014` -> XML unavailable
+- `21_on_focus` / `ISSUE-015` -> XML unavailable
+- `21_on_focus` / `ISSUE-016` -> XML unavailable
+- `22_on_input` / `ISSUE-001` -> XML unavailable
+- `22_on_input` / `ISSUE-002` -> XML unavailable
+- `22_on_input` / `ISSUE-003` -> XML unavailable
+- `22_on_input` / `ISSUE-004` -> XML unavailable
+- `22_on_input` / `ISSUE-005` -> XML unavailable
+- `22_on_input` / `ISSUE-006` -> XML unavailable
+- `22_on_input` / `ISSUE-007` -> XML unavailable
+- `22_on_input` / `ISSUE-008` -> XML unavailable
+- `22_on_input` / `ISSUE-009` -> XML unavailable
+- `22_on_input` / `ISSUE-010` -> XML unavailable
+- `22_on_input` / `ISSUE-011` -> XML unavailable
+- `22_on_input` / `ISSUE-012` -> XML unavailable
+- `22_on_input` / `ISSUE-013` -> XML unavailable
+- `22_on_input` / `ISSUE-014` -> XML unavailable
+- `22_on_input` / `ISSUE-015` -> XML unavailable
+- `22_on_input` / `ISSUE-016` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-001` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-002` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-003` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-004` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-005` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-006` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-007` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-008` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-009` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-010` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-011` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-012` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-013` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-014` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-015` -> XML unavailable
+- `24_parsing_obsolete_and_removed` / `ISSUE-016` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-001` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-002` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-003` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-004` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-005` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-006` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-007` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-008` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-009` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-010` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-011` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-012` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-013` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-014` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-015` -> XML unavailable
+- `25_sensory_characteristics` / `ISSUE-016` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-001` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-002` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-003` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-004` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-005` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-006` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-007` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-008` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-009` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-010` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-011` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-012` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-013` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-014` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-015` -> XML unavailable
+- `27_character_key_shortcuts` / `ISSUE-016` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-001` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-002` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-003` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-004` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-005` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-006` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-007` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-008` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-009` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-010` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-011` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-012` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-013` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-014` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-015` -> XML unavailable
+- `29_focus_not_obscured_minimum` / `ISSUE-016` -> XML unavailable

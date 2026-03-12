@@ -1,0 +1,84 @@
+# GROUP-148
+
+- DHash: `c2301381c0ca8069`
+- Image size: `1080x2392`
+- Representative checklist: `16_consistent_navigation`
+- Representative screen tag: `2026-03-12_030727`
+- Representative screen title: `SKAI`
+- Contributing checklists: `16_consistent_navigation`
+- Total contributing screens: 1
+- Total contributing issues: 63
+- Issue summary: input_missing_label x1, missing_accessible_name x28, naf_element x21, not_focusable x1, small_touch_target x12
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-148/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-148/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-148/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-148/enhanced.xml`
+
+## Issue Snippets
+
+- `16_consistent_navigation` / `ISSUE-122` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-122.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-123` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-123.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-124` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-124.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-125` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-125.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-126` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-126.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-127` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-127.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-128` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-128.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-129` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-129.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-130` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-130.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-131` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-131.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-132` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-132.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-133` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-133.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-134` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-134.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-135` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-135.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-136` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-136.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-137` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-137.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-138` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-138.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-139` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-139.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-140` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-140.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-141` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-141.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-142` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-142.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-143` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-143.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-144` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-144.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-145` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-145.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-146` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-146.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-147` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-147.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-148` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-148.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-149` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-149.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-150` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-150.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-151` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-151.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-152` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-152.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-153` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-153.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-154` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-154.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-155` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-155.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-156` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-156.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-157` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-157.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-158` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-158.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-159` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-159.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-160` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-160.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-161` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-161.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-162` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-162.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-163` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-163.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-164` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-164.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-165` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-165.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-166` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-166.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-167` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-167.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-168` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-168.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-169` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-169.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-170` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-170.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-171` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-171.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-172` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-172.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-173` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-173.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-174` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-174.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-175` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-175.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-176` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-176.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-177` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-177.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-178` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-178.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-179` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-179.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-180` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-180.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-181` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-181.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-182` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-182.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-183` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-183.xml` (exact)
+- `16_consistent_navigation` / `ISSUE-184` -> `checklist_reports/_review/evidence/GROUP-148/16_consistent_navigation__ISSUE-184.xml` (exact)

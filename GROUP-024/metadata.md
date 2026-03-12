@@ -1,0 +1,90 @@
+# GROUP-024
+
+- DHash: `0e2cb21f8545d2ca`
+- Image size: `1080x2392`
+- Representative checklist: `02_labels_or_instructions`
+- Representative screen tag: `2026-03-11_224414`
+- Representative screen title: `1`
+- Contributing checklists: `02_labels_or_instructions`, `03_identify_input_purpose`, `09_error_identification`, `11_error_suggestion`, `12_label_in_name`
+- Total contributing screens: 10
+- Total contributing issues: 69
+- Issue summary: missing_accessible_name x20, small_touch_target x49
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-024/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-024/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-024/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-024/enhanced.xml`
+
+## Issue Snippets
+
+- `02_labels_or_instructions` / `ISSUE-084` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-084.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-085` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-085.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-086` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-086.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-087` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-087.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-088` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-088.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-089` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-089.xml` (containing)
+- `02_labels_or_instructions` / `ISSUE-090` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-090.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-091` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-091.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-092` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-092.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-093` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-093.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-094` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-094.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-095` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-095.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-096` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-096.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-097` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-097.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-098` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-098.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-099` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-099.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-100` -> `checklist_reports/_review/evidence/GROUP-024/02_labels_or_instructions__ISSUE-100.xml` (exact)
+- `03_identify_input_purpose` / `ISSUE-053` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-054` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-055` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-056` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-057` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-058` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-059` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-060` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-061` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-062` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-063` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-064` -> XML unavailable
+- `03_identify_input_purpose` / `ISSUE-065` -> XML unavailable
+- `09_error_identification` / `ISSUE-048` -> XML unavailable
+- `09_error_identification` / `ISSUE-049` -> XML unavailable
+- `09_error_identification` / `ISSUE-050` -> XML unavailable
+- `09_error_identification` / `ISSUE-051` -> XML unavailable
+- `09_error_identification` / `ISSUE-052` -> XML unavailable
+- `09_error_identification` / `ISSUE-053` -> XML unavailable
+- `09_error_identification` / `ISSUE-054` -> XML unavailable
+- `09_error_identification` / `ISSUE-055` -> XML unavailable
+- `09_error_identification` / `ISSUE-056` -> XML unavailable
+- `09_error_identification` / `ISSUE-057` -> XML unavailable
+- `09_error_identification` / `ISSUE-058` -> XML unavailable
+- `09_error_identification` / `ISSUE-059` -> XML unavailable
+- `09_error_identification` / `ISSUE-060` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-048` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-049` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-050` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-051` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-052` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-053` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-054` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-055` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-056` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-057` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-058` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-059` -> XML unavailable
+- `11_error_suggestion` / `ISSUE-060` -> XML unavailable
+- `12_label_in_name` / `ISSUE-053` -> XML unavailable
+- `12_label_in_name` / `ISSUE-054` -> XML unavailable
+- `12_label_in_name` / `ISSUE-055` -> XML unavailable
+- `12_label_in_name` / `ISSUE-056` -> XML unavailable
+- `12_label_in_name` / `ISSUE-057` -> XML unavailable
+- `12_label_in_name` / `ISSUE-058` -> XML unavailable
+- `12_label_in_name` / `ISSUE-059` -> XML unavailable
+- `12_label_in_name` / `ISSUE-060` -> XML unavailable
+- `12_label_in_name` / `ISSUE-061` -> XML unavailable
+- `12_label_in_name` / `ISSUE-062` -> XML unavailable
+- `12_label_in_name` / `ISSUE-063` -> XML unavailable
+- `12_label_in_name` / `ISSUE-064` -> XML unavailable
+- `12_label_in_name` / `ISSUE-065` -> XML unavailable

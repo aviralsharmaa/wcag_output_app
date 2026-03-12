@@ -1,0 +1,101 @@
+# GROUP-201
+
+- DHash: `c6c086d0a223aaaa`
+- Image size: `1080x2392`
+- Representative checklist: `30_focus_visible`
+- Representative screen tag: `2026-03-12_065151`
+- Representative screen title: `Maps`
+- Contributing checklists: `30_focus_visible`, `31_link_purpose_in_context`, `36_pointer_cancellation`, `37_pointer_gestures`
+- Total contributing screens: 4
+- Total contributing issues: 80
+- Issue summary: image_missing_description x5, missing_accessible_name x9, small_touch_target x66
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-201/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-201/annotated.png`
+- Raw XML: unavailable
+- Enhanced XML: unavailable
+
+## Issue Snippets
+
+- `30_focus_visible` / `ISSUE-019` -> XML unavailable
+- `30_focus_visible` / `ISSUE-020` -> XML unavailable
+- `30_focus_visible` / `ISSUE-021` -> XML unavailable
+- `30_focus_visible` / `ISSUE-022` -> XML unavailable
+- `30_focus_visible` / `ISSUE-023` -> XML unavailable
+- `30_focus_visible` / `ISSUE-024` -> XML unavailable
+- `30_focus_visible` / `ISSUE-025` -> XML unavailable
+- `30_focus_visible` / `ISSUE-026` -> XML unavailable
+- `30_focus_visible` / `ISSUE-027` -> XML unavailable
+- `30_focus_visible` / `ISSUE-028` -> XML unavailable
+- `30_focus_visible` / `ISSUE-029` -> XML unavailable
+- `30_focus_visible` / `ISSUE-030` -> XML unavailable
+- `30_focus_visible` / `ISSUE-031` -> XML unavailable
+- `30_focus_visible` / `ISSUE-032` -> XML unavailable
+- `30_focus_visible` / `ISSUE-033` -> XML unavailable
+- `30_focus_visible` / `ISSUE-034` -> XML unavailable
+- `30_focus_visible` / `ISSUE-035` -> XML unavailable
+- `30_focus_visible` / `ISSUE-036` -> XML unavailable
+- `30_focus_visible` / `ISSUE-037` -> XML unavailable
+- `30_focus_visible` / `ISSUE-038` -> XML unavailable
+- `30_focus_visible` / `ISSUE-039` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-074` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-075` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-076` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-077` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-078` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-079` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-080` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-081` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-082` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-083` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-084` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-085` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-086` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-087` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-088` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-089` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-090` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-091` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-092` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-093` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-094` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-095` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-096` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-097` -> XML unavailable
+- `31_link_purpose_in_context` / `ISSUE-098` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-018` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-019` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-020` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-021` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-022` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-023` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-024` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-025` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-026` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-027` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-028` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-029` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-030` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-031` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-032` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-033` -> XML unavailable
+- `36_pointer_cancellation` / `ISSUE-034` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-018` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-019` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-020` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-021` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-022` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-023` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-024` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-025` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-026` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-027` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-028` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-029` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-030` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-031` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-032` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-033` -> XML unavailable
+- `37_pointer_gestures` / `ISSUE-034` -> XML unavailable

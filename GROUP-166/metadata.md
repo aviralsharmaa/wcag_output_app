@@ -1,0 +1,99 @@
+# GROUP-166
+
+- DHash: `c2aaaac48e848469`
+- Image size: `1080x2392`
+- Representative checklist: `07_focus_order`
+- Representative screen tag: `2026-03-12_001808`
+- Representative screen title: `Main`
+- Contributing checklists: `07_focus_order`, `25_sensory_characteristics`, `08_meaningful_sequence`, `12_label_in_name`, `20_language_of_parts`, `22_on_input`
+- Total contributing screens: 6
+- Total contributing issues: 78
+- Issue summary: missing_accessible_name x32, naf_element x12, small_touch_target x34
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-166/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-166/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-166/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-166/enhanced.xml`
+
+## Issue Snippets
+
+- `07_focus_order` / `ISSUE-029` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-029.xml` (exact)
+- `07_focus_order` / `ISSUE-030` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-030.xml` (exact)
+- `07_focus_order` / `ISSUE-031` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-031.xml` (exact)
+- `07_focus_order` / `ISSUE-032` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-032.xml` (exact)
+- `07_focus_order` / `ISSUE-033` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-033.xml` (exact)
+- `07_focus_order` / `ISSUE-034` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-034.xml` (containing)
+- `07_focus_order` / `ISSUE-035` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-035.xml` (exact)
+- `07_focus_order` / `ISSUE-036` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-036.xml` (exact)
+- `07_focus_order` / `ISSUE-037` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-037.xml` (exact)
+- `07_focus_order` / `ISSUE-038` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-038.xml` (exact)
+- `07_focus_order` / `ISSUE-039` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-039.xml` (exact)
+- `07_focus_order` / `ISSUE-040` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-040.xml` (exact)
+- `07_focus_order` / `ISSUE-041` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-041.xml` (exact)
+- `07_focus_order` / `ISSUE-042` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-042.xml` (exact)
+- `07_focus_order` / `ISSUE-043` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-043.xml` (exact)
+- `07_focus_order` / `ISSUE-044` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-044.xml` (exact)
+- `07_focus_order` / `ISSUE-045` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-045.xml` (exact)
+- `07_focus_order` / `ISSUE-046` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-046.xml` (exact)
+- `07_focus_order` / `ISSUE-047` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-047.xml` (exact)
+- `07_focus_order` / `ISSUE-048` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-048.xml` (exact)
+- `07_focus_order` / `ISSUE-049` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-049.xml` (exact)
+- `07_focus_order` / `ISSUE-050` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-050.xml` (exact)
+- `07_focus_order` / `ISSUE-051` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-051.xml` (exact)
+- `07_focus_order` / `ISSUE-052` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-052.xml` (exact)
+- `07_focus_order` / `ISSUE-053` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-053.xml` (exact)
+- `07_focus_order` / `ISSUE-054` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-054.xml` (exact)
+- `07_focus_order` / `ISSUE-055` -> `checklist_reports/_review/evidence/GROUP-166/07_focus_order__ISSUE-055.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-039` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-039.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-040` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-040.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-041` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-041.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-042` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-042.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-043` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-043.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-044` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-044.xml` (containing)
+- `25_sensory_characteristics` / `ISSUE-045` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-045.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-046` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-046.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-047` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-047.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-048` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-048.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-049` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-049.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-050` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-050.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-051` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-051.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-052` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-052.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-053` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-053.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-054` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-054.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-055` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-055.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-056` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-056.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-057` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-057.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-058` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-058.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-059` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-059.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-060` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-060.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-061` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-061.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-062` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-062.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-063` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-063.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-064` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-064.xml` (exact)
+- `25_sensory_characteristics` / `ISSUE-065` -> `checklist_reports/_review/evidence/GROUP-166/25_sensory_characteristics__ISSUE-065.xml` (exact)
+- `08_meaningful_sequence` / `ISSUE-029` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-030` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-031` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-032` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-033` -> XML unavailable
+- `08_meaningful_sequence` / `ISSUE-034` -> XML unavailable
+- `12_label_in_name` / `ISSUE-093` -> XML unavailable
+- `12_label_in_name` / `ISSUE-094` -> XML unavailable
+- `12_label_in_name` / `ISSUE-095` -> XML unavailable
+- `12_label_in_name` / `ISSUE-096` -> XML unavailable
+- `12_label_in_name` / `ISSUE-097` -> XML unavailable
+- `12_label_in_name` / `ISSUE-098` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-203` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-204` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-205` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-206` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-207` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-208` -> XML unavailable
+- `22_on_input` / `ISSUE-127` -> XML unavailable
+- `22_on_input` / `ISSUE-128` -> XML unavailable
+- `22_on_input` / `ISSUE-129` -> XML unavailable
+- `22_on_input` / `ISSUE-130` -> XML unavailable
+- `22_on_input` / `ISSUE-131` -> XML unavailable
+- `22_on_input` / `ISSUE-132` -> XML unavailable

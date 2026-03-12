@@ -1,0 +1,97 @@
+# GROUP-251
+
+- DHash: `ce94138380808069`
+- Image size: `1080x2392`
+- Representative checklist: `20_language_of_parts`
+- Representative screen tag: `2026-03-12_040444`
+- Representative screen title: `SKAI`
+- Contributing checklists: `20_language_of_parts`
+- Total contributing screens: 3
+- Total contributing issues: 76
+- Issue summary: input_missing_label x2, missing_accessible_name x33, naf_element x29, small_touch_target x12
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-251/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-251/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-251/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-251/enhanced.xml`
+
+## Issue Snippets
+
+- `20_language_of_parts` / `ISSUE-026` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-026.xml` (exact)
+- `20_language_of_parts` / `ISSUE-027` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-027.xml` (exact)
+- `20_language_of_parts` / `ISSUE-028` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-028.xml` (exact)
+- `20_language_of_parts` / `ISSUE-029` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-029.xml` (exact)
+- `20_language_of_parts` / `ISSUE-030` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-030.xml` (exact)
+- `20_language_of_parts` / `ISSUE-031` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-031.xml` (exact)
+- `20_language_of_parts` / `ISSUE-032` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-032.xml` (exact)
+- `20_language_of_parts` / `ISSUE-033` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-033.xml` (exact)
+- `20_language_of_parts` / `ISSUE-034` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-034.xml` (exact)
+- `20_language_of_parts` / `ISSUE-035` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-035.xml` (exact)
+- `20_language_of_parts` / `ISSUE-036` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-036.xml` (exact)
+- `20_language_of_parts` / `ISSUE-037` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-037.xml` (exact)
+- `20_language_of_parts` / `ISSUE-038` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-038.xml` (exact)
+- `20_language_of_parts` / `ISSUE-039` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-039.xml` (exact)
+- `20_language_of_parts` / `ISSUE-040` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-040.xml` (exact)
+- `20_language_of_parts` / `ISSUE-041` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-041.xml` (exact)
+- `20_language_of_parts` / `ISSUE-042` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-042.xml` (exact)
+- `20_language_of_parts` / `ISSUE-043` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-043.xml` (exact)
+- `20_language_of_parts` / `ISSUE-044` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-044.xml` (exact)
+- `20_language_of_parts` / `ISSUE-045` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-045.xml` (exact)
+- `20_language_of_parts` / `ISSUE-046` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-046.xml` (exact)
+- `20_language_of_parts` / `ISSUE-047` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-047.xml` (exact)
+- `20_language_of_parts` / `ISSUE-048` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-048.xml` (exact)
+- `20_language_of_parts` / `ISSUE-049` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-049.xml` (exact)
+- `20_language_of_parts` / `ISSUE-050` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-050.xml` (exact)
+- `20_language_of_parts` / `ISSUE-051` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-051.xml` (exact)
+- `20_language_of_parts` / `ISSUE-052` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-052.xml` (exact)
+- `20_language_of_parts` / `ISSUE-053` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-053.xml` (exact)
+- `20_language_of_parts` / `ISSUE-054` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-054.xml` (exact)
+- `20_language_of_parts` / `ISSUE-055` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-055.xml` (exact)
+- `20_language_of_parts` / `ISSUE-056` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-056.xml` (exact)
+- `20_language_of_parts` / `ISSUE-057` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-057.xml` (exact)
+- `20_language_of_parts` / `ISSUE-058` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-058.xml` (exact)
+- `20_language_of_parts` / `ISSUE-059` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-059.xml` (exact)
+- `20_language_of_parts` / `ISSUE-060` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-060.xml` (exact)
+- `20_language_of_parts` / `ISSUE-061` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-061.xml` (exact)
+- `20_language_of_parts` / `ISSUE-062` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-062.xml` (exact)
+- `20_language_of_parts` / `ISSUE-063` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-063.xml` (exact)
+- `20_language_of_parts` / `ISSUE-064` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-064.xml` (exact)
+- `20_language_of_parts` / `ISSUE-065` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-065.xml` (exact)
+- `20_language_of_parts` / `ISSUE-066` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-066.xml` (exact)
+- `20_language_of_parts` / `ISSUE-067` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-067.xml` (exact)
+- `20_language_of_parts` / `ISSUE-068` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-068.xml` (exact)
+- `20_language_of_parts` / `ISSUE-069` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-069.xml` (exact)
+- `20_language_of_parts` / `ISSUE-070` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-070.xml` (exact)
+- `20_language_of_parts` / `ISSUE-071` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-071.xml` (exact)
+- `20_language_of_parts` / `ISSUE-072` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-072.xml` (exact)
+- `20_language_of_parts` / `ISSUE-073` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-073.xml` (exact)
+- `20_language_of_parts` / `ISSUE-074` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-074.xml` (exact)
+- `20_language_of_parts` / `ISSUE-075` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-075.xml` (exact)
+- `20_language_of_parts` / `ISSUE-076` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-076.xml` (exact)
+- `20_language_of_parts` / `ISSUE-077` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-077.xml` (exact)
+- `20_language_of_parts` / `ISSUE-078` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-078.xml` (exact)
+- `20_language_of_parts` / `ISSUE-079` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-079.xml` (exact)
+- `20_language_of_parts` / `ISSUE-080` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-080.xml` (exact)
+- `20_language_of_parts` / `ISSUE-081` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-081.xml` (exact)
+- `20_language_of_parts` / `ISSUE-082` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-082.xml` (exact)
+- `20_language_of_parts` / `ISSUE-083` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-083.xml` (exact)
+- `20_language_of_parts` / `ISSUE-084` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-084.xml` (exact)
+- `20_language_of_parts` / `ISSUE-085` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-085.xml` (exact)
+- `20_language_of_parts` / `ISSUE-086` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-086.xml` (exact)
+- `20_language_of_parts` / `ISSUE-087` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-087.xml` (exact)
+- `20_language_of_parts` / `ISSUE-088` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-088.xml` (exact)
+- `20_language_of_parts` / `ISSUE-089` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-089.xml` (exact)
+- `20_language_of_parts` / `ISSUE-090` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-090.xml` (exact)
+- `20_language_of_parts` / `ISSUE-091` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-091.xml` (exact)
+- `20_language_of_parts` / `ISSUE-092` -> `checklist_reports/_review/evidence/GROUP-251/20_language_of_parts__ISSUE-092.xml` (exact)
+- `20_language_of_parts` / `ISSUE-017` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-018` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-019` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-020` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-021` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-022` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-023` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-024` -> XML unavailable
+- `20_language_of_parts` / `ISSUE-025` -> XML unavailable

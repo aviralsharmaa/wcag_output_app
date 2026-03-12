@@ -1,0 +1,101 @@
+# GROUP-187
+
+- DHash: `c68190c2c3d35068`
+- Image size: `1080x2392`
+- Representative checklist: `02_labels_or_instructions`
+- Representative screen tag: `2026-03-11_224314`
+- Representative screen title: `Main`
+- Contributing checklists: `02_labels_or_instructions`, `09_error_identification`, `15_consistent_identification`
+- Total contributing screens: 3
+- Total contributing issues: 80
+- Issue summary: input_missing_label x6, missing_accessible_name x24, naf_element x6, small_touch_target x44
+
+## Evidence Files
+
+- Raw screenshot: `checklist_reports/_review/evidence/GROUP-187/raw.png`
+- Annotated screenshot: `checklist_reports/_review/evidence/GROUP-187/annotated.png`
+- Raw XML: `checklist_reports/_review/evidence/GROUP-187/raw.xml`
+- Enhanced XML: `checklist_reports/_review/evidence/GROUP-187/enhanced.xml`
+
+## Issue Snippets
+
+- `02_labels_or_instructions` / `ISSUE-017` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-017.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-018` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-018.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-019` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-019.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-020` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-020.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-021` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-021.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-022` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-022.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-023` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-023.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-024` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-024.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-025` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-025.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-026` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-026.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-027` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-027.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-028` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-028.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-029` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-029.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-030` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-030.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-031` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-031.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-032` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-032.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-033` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-033.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-034` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-034.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-035` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-035.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-036` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-036.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-037` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-037.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-038` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-038.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-039` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-039.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-040` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-040.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-041` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-041.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-042` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-042.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-043` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-043.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-044` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-044.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-045` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-045.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-046` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-046.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-047` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-047.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-048` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-048.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-049` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-049.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-050` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-050.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-051` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-051.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-052` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-052.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-053` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-053.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-054` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-054.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-055` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-055.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-056` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-056.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-057` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-057.xml` (exact)
+- `02_labels_or_instructions` / `ISSUE-058` -> `checklist_reports/_review/evidence/GROUP-187/02_labels_or_instructions__ISSUE-058.xml` (exact)
+- `09_error_identification` / `ISSUE-017` -> XML unavailable
+- `09_error_identification` / `ISSUE-018` -> XML unavailable
+- `09_error_identification` / `ISSUE-019` -> XML unavailable
+- `09_error_identification` / `ISSUE-020` -> XML unavailable
+- `09_error_identification` / `ISSUE-021` -> XML unavailable
+- `09_error_identification` / `ISSUE-022` -> XML unavailable
+- `09_error_identification` / `ISSUE-023` -> XML unavailable
+- `09_error_identification` / `ISSUE-024` -> XML unavailable
+- `09_error_identification` / `ISSUE-025` -> XML unavailable
+- `09_error_identification` / `ISSUE-026` -> XML unavailable
+- `09_error_identification` / `ISSUE-027` -> XML unavailable
+- `09_error_identification` / `ISSUE-028` -> XML unavailable
+- `09_error_identification` / `ISSUE-029` -> XML unavailable
+- `09_error_identification` / `ISSUE-030` -> XML unavailable
+- `09_error_identification` / `ISSUE-031` -> XML unavailable
+- `09_error_identification` / `ISSUE-032` -> XML unavailable
+- `09_error_identification` / `ISSUE-033` -> XML unavailable
+- `09_error_identification` / `ISSUE-034` -> XML unavailable
+- `09_error_identification` / `ISSUE-035` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-013` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-014` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-015` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-016` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-017` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-018` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-019` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-020` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-021` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-022` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-023` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-024` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-025` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-026` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-027` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-028` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-029` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-030` -> XML unavailable
+- `15_consistent_identification` / `ISSUE-031` -> XML unavailable
